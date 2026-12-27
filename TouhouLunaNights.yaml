@@ -1,0 +1,28 @@
+name: Sakuya{number}
+game: Touhou Luna Nights
+requires:
+  version: 0.6.4
+
+Touhou Luna Nights:
+  progression_balancing: 50
+  accessibility: full
+
+  # flandre      - defeat Flandre (stage 5)
+  # extra_stage  - defeat Reimu (the extra stage opens after Flandre)
+  # main_bosses  - bosses of stages 1-4, Nitori and Flandre
+  # all_bosses   - main bosses, Cirno and Reimu
+  goal: flandre
+
+  # Start with Slide (first Progressive Ability)
+  start_with_slide: true
+
+  # The 10 Time / Knife Ups in the shop become locations (needs a lot of gold)
+  shopsanity: false
+
+  # Trash cans as locations: off, filler_only, anything
+  trash_cans: filler_only
+
+  # Shuffle the bosses: off, main (stages 1-4), with_cirno (stages 1-4 and Cirno)
+  random_bosses: off
+
+  death_link: false
